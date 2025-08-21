@@ -3,17 +3,19 @@
 <!--StartFragment--><html><head></head><body><h1>RPAL Autograder Wiki</h1>
 <h2>Table of Contents</h2>
 <ul>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#quick-start">Quick Start</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#what-is-rpal">What is RPAL?</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#before-vs-after-comparison">Before vs After Comparison</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#key-features">Key Features</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#installation">Installation</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#usage-examples">Usage Examples</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#configuration">Configuration</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#troubleshooting">Troubleshooting</a></li>
-<li><a href="https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#performance-benchmarks">Performance Benchmarks</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#quick-start">Quick Start</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#what-is-rpal">What is RPAL?</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#before-vs-after-comparison">Before vs After Comparison</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#key-features">Key Features</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#installation">Installation</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#usage-examples">Usage Examples</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#configuration">Configuration</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#troubleshooting">Troubleshooting</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#performance-benchmarks">Performance Benchmarks</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#api-reference">API Reference</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#contributing">Contributing</a></li>
+<li><a href="https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#license">License</a></li>
 </ul>
-<hr>
 <h2>Quick Start</h2>
 <h3>New to RPAL Autograder? Launch in 30 seconds!</h3>
 <p><strong>Instant Setup</strong></p>
@@ -23,22 +25,20 @@ python3 rpal_grader.py --help
 </code></pre>
 <p><strong>Cloud Ready</strong>
 <a href="https://gitpod.io/#https://github.com/randikapra/rpal-autograder"><img src="https://img.shields.io/badge/Gitpod-Ready--to--Code-908a85?style=for-the-badge&amp;logo=gitpod" alt="Open in Gitpod"></a></p>
-<hr>
 <h2>What is RPAL?</h2>
 <p><strong>RPAL</strong> stands for <strong>Right-Associative Programming Assignment Language</strong> - a functional programming language used in computer science education. This autograder provides automated evaluation of student assignments, delivering consistent and efficient grading without manual intervention.</p>
 <h3>Core Capabilities</h3>
 
 Feature | Description
 -- | --
-🔍 Smart Discovery | Recursively searches nested folder structures
-🚀 Multi-Language | Supports Python, Java, C++, C with automatic detection
-📊 Advanced Analytics | Detailed scoring and performance reports
-🛡️ Robust Testing | Handles multiple execution modes (run, AST, ST)
-⚡ High Performance | Batch processing with parallel execution
-📈 Comprehensive Reporting | CSV, JSON, Excel export formats
+Smart Discovery | Recursively searches nested folder structures
+Multi-Language | Supports Python, Java, C++, C with automatic detection
+Advanced Analytics | Detailed scoring and performance reports
+Robust Testing | Handles multiple execution modes (run, AST, ST)
+High Performance | Batch processing with parallel execution
+Comprehensive Reporting | CSV, JSON, Excel export formats
 
 
-<hr>
 <h2>Contributing</h2>
 <h3>Development Setup</h3>
 <pre><code class="language-bash"># Clone repository
@@ -66,7 +66,6 @@ pytest --cov=rpal_grader tests/
 flake8 rpal_grader.py
 black --check rpal_grader.py
 </code></pre>
-<hr>
 <h2>License</h2>
 <p>This project is licensed under the MIT License - see the <a href="https://claude.ai/chat/LICENSE">LICENSE</a> file for details.</p>
 <h3>Citation</h3>
@@ -75,24 +74,25 @@ black --check rpal_grader.py
   title={RPAL Autograder: Automated Assessment for Functional Programming},
   author={Randika Pramuditha},
   url={https://github.com/randikapra/rpal-autograder},
-  year={2024}
+  year={2025}
 }
 </code></pre></body></html><!--EndFragment-->
 </body>
 </html># RPAL Autograder Wiki
 
 ## Table of Contents
-- [[Quick Start](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#quick-start)](#quick-start)
-- [[What is RPAL?](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#what-is-rpal)](#what-is-rpal)
-- [[Before vs After Comparison](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#before-vs-after-comparison)](#before-vs-after-comparison)
-- [[Key Features](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#key-features)](#key-features)
-- [[Installation](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#installation)](#installation)
-- [[Usage Examples](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#usage-examples)](#usage-examples)
-- [[Configuration](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#configuration)](#configuration)
-- [[Troubleshooting](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#troubleshooting)](#troubleshooting)
-- [[Performance Benchmarks](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#performance-benchmarks)](#performance-benchmarks)
-
----
+- [[Quick Start](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#quick-start)](#quick-start)
+- [[What is RPAL?](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#what-is-rpal)](#what-is-rpal)
+- [[Before vs After Comparison](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#before-vs-after-comparison)](#before-vs-after-comparison)
+- [[Key Features](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#key-features)](#key-features)
+- [[Installation](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#installation)](#installation)
+- [[Usage Examples](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#usage-examples)](#usage-examples)
+- [[Configuration](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#configuration)](#configuration)
+- [[Troubleshooting](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#troubleshooting)](#troubleshooting)
+- [[Performance Benchmarks](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#performance-benchmarks)](#performance-benchmarks)
+- [[API Reference](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#api-reference)](#api-reference)
+- [[Contributing](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#contributing)](#contributing)
+- [[License](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#license)](#license)
 
 ## Quick Start
 
@@ -108,8 +108,6 @@ python3 rpal_grader.py --help
 **Cloud Ready**
 [![Open in Gitpod](https://img.shields.io/badge/Gitpod-Ready--to--Code-908a85?style=for-the-badge&logo=gitpod)](https://gitpod.io/#https://github.com/randikapra/rpal-autograder)
 
----
-
 ## What is RPAL?
 
 **RPAL** stands for **Right-Associative Programming Assignment Language** - a functional programming language used in computer science education. This autograder provides automated evaluation of student assignments, delivering consistent and efficient grading without manual intervention.
@@ -118,14 +116,12 @@ python3 rpal_grader.py --help
 
 | Feature | Description |
 |---------|-------------|
-| 🔍 Smart Discovery | Recursively searches nested folder structures |
-| 🚀 Multi-Language | Supports Python, Java, C++, C with automatic detection |
-| 📊 Advanced Analytics | Detailed scoring and performance reports |
-| 🛡️ Robust Testing | Handles multiple execution modes (run, AST, ST) |
-| ⚡ High Performance | Batch processing with parallel execution |
-| 📈 Comprehensive Reporting | CSV, JSON, Excel export formats |
-
----
+| Smart Discovery | Recursively searches nested folder structures |
+| Multi-Language | Supports Python, Java, C++, C with automatic detection |
+| Advanced Analytics | Detailed scoring and performance reports |
+| Robust Testing | Handles multiple execution modes (run, AST, ST) |
+| High Performance | Batch processing with parallel execution |
+| Comprehensive Reporting | CSV, JSON, Excel export formats |
 
 ## Before vs After Comparison
 
@@ -139,8 +135,6 @@ python3 rpal_grader.py --help
 | **Error Detection** | Manual review | Automated detection | **Zero oversight** |
 | **Scalability** | Limited by instructor time | Unlimited submissions | **Infinite scale** |
 | **Human Fatigue** | Decreases accuracy over time | No fatigue factor | **Always fresh** |
-
----
 
 ## Key Features
 
@@ -161,12 +155,10 @@ python3 rpal_grader.py --help
 
 | Score Type | Criteria | Points | Status |
 |------------|----------|--------|--------|
-| **Perfect Match** | Exact output correspondence | 4.67 | ✅ |
-| **High Similarity** | >80% content match | 3.0-4.6 | 🟡 |
-| **Partial Credit** | Recognizable patterns | 1.0-2.9 | 🟠 |
-| **Runtime Error** | Crashes, timeouts, exceptions | 0.0 | ❌ |
-
----
+| **Perfect Match** | Exact output correspondence | 4.67 | Pass |
+| **High Similarity** | >80% content match | 3.0-4.6 | Partial |
+| **Partial Credit** | Recognizable patterns | 1.0-2.9 | Minimal |
+| **Runtime Error** | Crashes, timeouts, exceptions | 0.0 | Fail |
 
 ## Installation
 
@@ -211,8 +203,6 @@ gcc --version        # For C/C++ support
 javac -version       # For Java support
 make --version       # For Makefile support
 ```
-
----
 
 ## Usage Examples
 
@@ -270,8 +260,6 @@ results = grader.grade_all(parallel=True)
 # Export results
 grader.export_csv("results.csv", format="gradebook")
 ```
-
----
 
 ## Configuration
 
@@ -340,19 +328,17 @@ st: compile
 	java -cp $(JAVA_OUT) $(MAIN_CLASS) -st $(file)
 ```
 
----
-
 ## Troubleshooting
 
 ### Common Issues and Solutions
 
 | Issue | Quick Fix | Guide |
 |-------|-----------|-------|
-| Permission denied | `chmod +x grading_workspace/rpal/rpal.exe` | [[Setup Guide](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#installation)](#installation) |
-| Java not found | `sudo apt install default-jdk` | [[Dependencies](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#dependencies-installation)](#dependencies-installation) |
-| Timeout errors | `python3 rpal_grader.py --timeout 60` | [[Configuration](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#configuration)](#configuration) |
-| Python import error | `pip3 install -r requirements.txt` | [[Installation](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#installation)](#installation) |
-| No results generated | Check workspace structure | [[Workspace Setup](https://claude.ai/chat/a1123c72-b752-4223-b97d-ee5b47db2ed2#usage-examples)](#usage-examples) |
+| Permission denied | `chmod +x grading_workspace/rpal/rpal.exe` | [[Setup Guide](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#installation)](#installation) |
+| Java not found | `sudo apt install default-jdk` | [[Dependencies](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#dependencies-installation)](#dependencies-installation) |
+| Timeout errors | `python3 rpal_grader.py --timeout 60` | [[Configuration](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#configuration)](#configuration) |
+| Python import error | `pip3 install -r requirements.txt` | [[Installation](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#installation)](#installation) |
+| No results generated | Check workspace structure | [[Usage Examples](https://claude.ai/chat/13a9e991-a9f1-49e0-93c1-da6a11b4792a#usage-examples)](#usage-examples) |
 
 ### Debug Commands
 
@@ -366,8 +352,6 @@ python3 rpal_grader.py --single student001 grading_workspace
 # Validate workspace only
 python3 rpal_grader.py --validate-only grading_workspace
 ```
-
----
 
 ## Performance Benchmarks
 
@@ -395,8 +379,6 @@ python3 rpal_grader.py --validate-only grading_workspace
 | **Accuracy Rate** | 99.9% |
 | **Students Per Batch** | 150+ |
 
----
-
 ## Grading Methodology
 
 ### Score Distribution
@@ -410,15 +392,50 @@ python3 rpal_grader.py --validate-only grading_workspace
 
 | Component | Weight | Automated | Manual |
 |-----------|--------|-----------|---------|
-| **Algorithm Correctness** | 70 points | ✅ | ❌ |
-| ├── 5 Test Cases × 14 points | | | |
-| ├── Run Mode (4.67 pts each) | 23.35 pts | ✅ | |
-| ├── AST Mode (4.67 pts each) | 23.35 pts | ✅ | |
-| └── ST Mode (4.67 pts each) | 23.30 pts | ✅ | |
-| **Comments & Code Style** | 10 points | ❌ | ✅ |
-| **Documentation & Report** | 20 points | ❌ | ✅ |
+| **Algorithm Correctness** | 70 points | Yes | No |
+| Test Cases (5 × 14 points) | | | |
+| Run Mode (4.67 pts each) | 23.35 pts | Yes | |
+| AST Mode (4.67 pts each) | 23.35 pts | Yes | |
+| ST Mode (4.67 pts each) | 23.30 pts | Yes | |
+| **Comments & Code Style** | 10 points | No | Yes |
+| **Documentation & Report** | 20 points | No | Yes |
 
----
+## API Reference
+
+### Core Classes
+
+```python
+class RpalGrader:
+    """Main grading engine with advanced features"""
+    
+    def __init__(self, workspace_path: str, config: GradingConfig = None)
+    def validate_workspace(self) -> ValidationResult
+    def grade_submission(self, submission_name: str, **kwargs) -> GradingResult
+    def grade_all(self, parallel: bool = False) -> List[GradingResult]
+    def export_csv(self, filename: str, format: str = "standard") -> bool
+
+class GradingResult:
+    """Comprehensive result container"""
+    
+    submission_name: str
+    total_score: float
+    max_score: float
+    test_results: List[TestResult]
+    execution_method: ExecutionMethod
+    processing_time: float
+    errors: List[str]
+    warnings: List[str]
+
+class TestResult:
+    """Individual test case result"""
+    
+    test_name: str
+    run_score: float
+    ast_score: float
+    st_score: float
+    execution_time: float
+    error_messages: List[str]
+```
 
 ## Repository Structure
 
@@ -439,8 +456,6 @@ rpal-autograder/
 └── examples/                  # Sample submissions
 ```
 
----
-
 ## Migration Guide
 
 ### From v1.x to v2.x
@@ -457,8 +472,6 @@ python3 scripts/migrate_v1_to_v2.py old_workspace/ new_workspace/
 | `timeout=30` | `"timeout_seconds": 30` | JSON format |
 | `parallel_jobs=2` | `"max_parallel_jobs": 2` | Renamed |
 | `strict_mode=true` | `"scoring": "strict"` | More granular |
-
----
 
 ## Contributing
 
@@ -493,8 +506,6 @@ pytest --cov=rpal_grader tests/
 flake8 rpal_grader.py
 black --check rpal_grader.py
 ```
-
----
 
 ## License
 
